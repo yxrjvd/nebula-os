@@ -1,0 +1,409 @@
+═══════════════════════════════════════════════════════════════
+   NEBULA OS - COMPLETE SETUP GUIDE
+   Read this first. 15 minutes to a live site.
+═══════════════════════════════════════════════════════════════
+
+
+HELLO! THANK YOU FOR YOUR PURCHASE 🎉
+
+This guide will walk you through everything from zero to a live
+website on the internet. No prior experience needed.
+
+If you can copy and paste, you can launch this site.
+
+
+
+═══════════════════════════════════════════════════════════════
+   WHAT YOU JUST DOWNLOADED
+═══════════════════════════════════════════════════════════════
+
+Inside the ZIP file you will find:
+
+   📁 nebula-os/                  The website template
+      📁 app/                     All your pages (Home, About, etc)
+      📁 components/              The building blocks of your site
+      📁 lib/                     Your text content (edit this)
+      📁 public/                  Your images and logos go here
+      📄 README.md                Quick reference
+      📄 DOCUMENTATION.md         Full customization guide
+      📄 LICENSE.md               Your commercial license
+      📄 GUMROAD_LISTING.txt      (Ignore this, not for you)
+      📄 SETUP_GUIDE.txt          You are reading this
+
+
+
+═══════════════════════════════════════════════════════════════
+   PART 1: WHAT YOU NEED BEFORE STARTING
+═══════════════════════════════════════════════════════════════
+
+You need ONE thing installed on your computer:
+
+   ✓ Node.js (version 18.17 or higher)
+
+To check if you have it:
+   1. Open Terminal (Mac) or Command Prompt (Windows)
+   2. Type:   node --version
+   3. Press Enter
+
+If you see something like "v20.10.0", you are ready. Skip to Part 2.
+
+If you see "command not found" or an error:
+   1. Go to https://nodejs.org
+   2. Click the green "LTS" button
+   3. Download and install
+   4. Restart your Terminal/Command Prompt
+   5. Try the version check again
+
+
+You also need a code editor. We recommend:
+
+   ✓ VS Code (free) - https://code.visualstudio.com
+
+
+
+═══════════════════════════════════════════════════════════════
+   PART 2: RUN THE SITE ON YOUR COMPUTER
+═══════════════════════════════════════════════════════════════
+
+Step 1: Extract the ZIP file
+   - Right-click nebula-os.zip → Extract All
+   - You will get a folder called "nebula-os"
+   - Save it somewhere easy to find (like your Desktop)
+
+Step 2: Open the folder in your Terminal
+   
+   ON MAC:
+   - Open Finder
+   - Right-click the "nebula-os" folder
+   - Choose "New Terminal at Folder"
+   
+   ON WINDOWS:
+   - Open the "nebula-os" folder in File Explorer
+   - Click in the address bar at the top (where the path is shown)
+   - Type: cmd
+   - Press Enter
+   
+   EASIEST METHOD (Mac or Windows):
+   - Open VS Code
+   - File → Open Folder → choose "nebula-os"
+   - Press Ctrl + ` (backtick key, top-left of keyboard) to open Terminal
+
+Step 3: Install the website (one time only)
+   
+   In the Terminal, type this and press Enter:
+   
+      npm install
+   
+   This downloads all the parts needed to run the site.
+   Wait 1 to 3 minutes. You will see lots of text scrolling.
+   It is done when you can type again.
+
+Step 4: Start the site
+   
+   Type this and press Enter:
+   
+      npm run dev
+   
+   You will see something like this:
+   
+      ▲ Next.js 15.1.0
+      - Local: http://localhost:3000
+   
+   The site is now running on your computer.
+
+Step 5: View your site
+   
+   Open your web browser (Chrome, Safari, etc)
+   Go to:  http://localhost:3000
+   
+   🎉 YOUR SITE IS LIVE LOCALLY
+
+
+
+═══════════════════════════════════════════════════════════════
+   PART 3: HOW TO CUSTOMIZE YOUR SITE
+═══════════════════════════════════════════════════════════════
+
+The magic of this template: 90% of your changes happen in
+ONE FILE.
+
+Open the "nebula-os" folder in VS Code.
+Then open the file:
+
+   lib/content.ts
+
+This file contains every text, link, and number on your site.
+Change it, save, and your site updates instantly in the browser.
+
+
+WHAT TO CHANGE IN lib/content.ts:
+
+▌ Your brand name and tagline:
+
+   export const SITE = {
+     name: 'Your Brand',           ← Change this
+     tagline: 'Your tagline',      ← Change this
+     url: 'https://yoursite.com',  ← Change this
+     email: 'hello@yoursite.com',  ← Change this
+   };
+
+▌ Your hero section (the big top section):
+
+   export const HERO = {
+     eyebrow: 'Now in private beta',
+     headline: 'Your\nhero\nheadline.',
+     subhead: 'Your supporting sentence here.',
+     primaryCta: { label: 'Get Started', href: '#' },
+     secondaryCta: { label: 'Watch Demo', href: '#' },
+   };
+
+   TIP: Use \n in the headline to create line breaks.
+
+▌ Your statistics:
+
+   export const STATS = [
+     { value: '10K', label: 'Happy customers' },
+     { value: '99%', label: 'Uptime' },
+   ];
+
+▌ Your features (the bento grid):
+
+   Change titles and descriptions in the FEATURES array.
+
+▌ Your testimonials:
+
+   Replace names, roles, companies, and quotes in TESTIMONIALS.
+
+▌ Your pricing:
+
+   Update plan names, prices, and features in PRICING.
+
+▌ Your FAQ questions:
+
+   Edit the FAQ array.
+
+▌ Your blog posts (titles and excerpts):
+
+   Update the BLOG_POSTS array.
+
+
+HOW TO CHANGE COLORS:
+
+Open the file:  tailwind.config.ts
+
+Find this section:
+
+   colors: {
+     void: '#08080B',       ← Dark background color
+     graphite: '#111114',   ← Card background
+     violet: '#7C5CFF',     ← Main accent color (most important)
+     plasma: '#4DA8FF',     ← Secondary accent
+     acid: '#C5FF4A',       ← Highlight color
+   }
+
+Change the hex codes (#7C5CFF etc) to your brand colors.
+Use https://coolors.co to find color combinations you love.
+
+
+HOW TO CHANGE YOUR LOGO:
+
+Open the file:  components/layout/Navbar.tsx
+
+Find this part near the top of the navigation:
+
+   <Link href="/" className="flex items-center gap-2 group">
+
+The animated square is your logo placeholder.
+You can replace it with:
+
+Option A - A text-only logo (easiest):
+   Delete the colored square div
+   Keep the {SITE.name} text
+
+Option B - An image logo:
+   Put your logo file in:  public/logo.svg  (or .png)
+   Then replace the colored square with:
+   
+      <img src="/logo.svg" alt="Logo" className="w-8 h-8" />
+
+
+HOW TO ADD IMAGES:
+
+1. Put your images in the "public/images/" folder
+2. Reference them in your code like this:
+   
+      <img src="/images/your-image.jpg" alt="description" />
+
+Tip: Use compressed JPG or WebP files under 300KB each.
+
+
+
+═══════════════════════════════════════════════════════════════
+   PART 4: PUT YOUR SITE ON THE INTERNET (FREE)
+═══════════════════════════════════════════════════════════════
+
+When your site looks the way you want, deploy it online for free
+using Vercel. It takes 5 minutes.
+
+
+METHOD 1: GITHUB + VERCEL (RECOMMENDED, EASIEST)
+
+Step 1: Create a free GitHub account
+   - Go to https://github.com
+   - Sign up if you do not have an account
+
+Step 2: Install GitHub Desktop (no terminal needed)
+   - Download from https://desktop.github.com
+   - Sign in with your GitHub account
+
+Step 3: Push your code to GitHub
+   - Open GitHub Desktop
+   - File → Add Local Repository → choose your nebula-os folder
+   - Click "Publish repository"
+   - Give it a name like "my-website"
+   - Click "Publish Repository"
+
+Step 4: Connect to Vercel
+   - Go to https://vercel.com
+   - Sign up using your GitHub account
+   - Click "Add New Project"
+   - Find your repository and click "Import"
+   - Click "Deploy"
+
+Step 5: Wait 2 minutes for deployment to finish
+   You will see a URL like:
+   
+      https://my-website.vercel.app
+   
+   🎉 YOUR SITE IS LIVE
+
+
+METHOD 2: VERCEL CLI (FOR DEVELOPERS)
+
+Step 1: Install Vercel CLI in Terminal
+   
+      npm install -g vercel
+
+Step 2: Deploy
+   
+   In your project folder, type:
+   
+      vercel
+   
+   Follow the prompts and choose defaults.
+
+
+IMPORTANT NOTE FOR VERCEL DEPLOYMENT:
+
+This template is already configured to build successfully on Vercel.
+If your build fails for any reason:
+
+1. Check Vercel build logs (click the failed deployment to see them)
+2. Most common issue: outdated Node version
+   Fix: In Vercel project Settings → General → Node.js Version, 
+   set it to 20.x or higher
+3. Email support@nebula-os.com if you get stuck
+
+
+
+═══════════════════════════════════════════════════════════════
+   PART 5: CONNECT A CUSTOM DOMAIN (OPTIONAL)
+═══════════════════════════════════════════════════════════════
+
+To use your own domain (like yourbrand.com):
+
+1. Buy a domain from Namecheap, Google Domains, or GoDaddy
+2. Go to your project in the Vercel dashboard
+3. Click "Settings" → "Domains"
+4. Type your domain and click "Add"
+5. Follow the instructions to update DNS at your domain provider
+
+Done. Your site is at yourbrand.com.
+
+
+
+═══════════════════════════════════════════════════════════════
+   PART 6: COMMON QUESTIONS
+═══════════════════════════════════════════════════════════════
+
+Q: I changed something but I cannot see it on the site.
+A: Make sure you saved the file (Cmd+S on Mac, Ctrl+S on Windows).
+   The dev server reloads automatically. Refresh your browser.
+
+Q: I see "hydration error" or "tree hydrated but some attributes didn't match"
+A: This is almost always caused by a browser extension (Grammarly, ad blocker, 
+   dark mode extension, password manager, etc) modifying the page before React 
+   loads. Two solutions:
+   - Open the site in an Incognito/Private window to confirm the error goes away
+   - Disable problematic extensions on localhost
+   The fix is already built into the template using suppressHydrationWarning, 
+   but some extensions still cause warnings. The site works perfectly either 
+   way. This warning never appears on a deployed production site.
+
+Q: I see an error in red text in the terminal.
+A: Read the error message. It usually tells you which file and line.
+   Most common cause: a missing comma or quote in lib/content.ts.
+
+Q: How do I stop the dev server?
+A: In your Terminal, press Ctrl + C.
+
+Q: Can I edit pages other than the homepage?
+A: Yes. Each page lives in the app/ folder.
+   For example: app/about/page.tsx is the About page.
+
+Q: How do I add a new page?
+A: Create a folder in app/ with your page name.
+   Then add a page.tsx file inside.
+   See DOCUMENTATION.md for the template code.
+
+Q: Can I use this for client work?
+A: Yes. Your license allows unlimited personal and client projects.
+
+Q: Can I sell this template myself?
+A: No. The license does not allow reselling the template files.
+
+Q: The custom cursor is annoying. Can I remove it?
+A: Yes. Open app/layout.tsx and remove the line:
+      <CustomCursor />
+
+Q: I want to remove the smooth scroll. How?
+A: In app/layout.tsx remove the line:
+      <SmoothScroll />
+
+Q: I need help. Who do I contact?
+A: Email support@nebula-os.com
+   We reply within 24 hours.
+
+
+
+═══════════════════════════════════════════════════════════════
+   PART 7: NEXT STEPS
+═══════════════════════════════════════════════════════════════
+
+You did it. Here is what to do next:
+
+   ✓ Customize lib/content.ts with your brand info
+   ✓ Update colors in tailwind.config.ts
+   ✓ Replace placeholder logo
+   ✓ Add your images to public/images/
+   ✓ Update SEO metadata in app/layout.tsx
+   ✓ Deploy to Vercel
+   ✓ Connect your custom domain
+   ✓ Ship and celebrate 🚀
+
+
+For deeper customization, read DOCUMENTATION.md.
+
+
+
+═══════════════════════════════════════════════════════════════
+   THANK YOU!
+═══════════════════════════════════════════════════════════════
+
+If Nebula OS helped you launch faster, we would love to hear from
+you. Tag us on Twitter with a screenshot of your live site.
+
+Happy shipping.
+
+— The Nebula OS Team
+support@nebula-os.com

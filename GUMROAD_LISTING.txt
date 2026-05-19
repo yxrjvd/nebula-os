@@ -1,0 +1,310 @@
+═══════════════════════════════════════════════════════════════
+   NEBULA OS - GUMROAD PRODUCT LISTING
+   Copy and paste into your Gumroad product page
+═══════════════════════════════════════════════════════════════
+
+
+═══════════════════════════════════════════════════════════════
+   1. PRODUCT TITLE
+═══════════════════════════════════════════════════════════════
+
+Nebula OS — Premium AI Startup Website Template
+
+
+═══════════════════════════════════════════════════════════════
+   2. PRODUCT TAGLINE / SUBTITLE
+═══════════════════════════════════════════════════════════════
+
+The agency-quality Next.js template for AI startups. Ship a 
+$50,000-quality website this weekend.
+
+
+═══════════════════════════════════════════════════════════════
+   3. MAIN PRODUCT DESCRIPTION
+   (copy and paste the entire block below into Gumroad's
+    description field)
+═══════════════════════════════════════════════════════════════
+
+
+🚀 LAUNCH YOUR AI STARTUP WEBSITE IN 48 HOURS
+
+Most website templates for AI startups look outdated. Generic 
+gradients. Lifeless layouts. Boring buttons.
+
+Nebula OS is different.
+
+This is the website template that AI founders actually want. 
+Built to match the visual quality of Linear, Vercel, and 
+Anthropic. Smooth animations. Premium feel. Production-ready 
+code you can deploy today.
+
+If you are launching an AI product and want it to look like a 
+funded startup on day one, this is your template.
+
+
+✨ WHY BUYERS LOVE NEBULA OS
+
+✓ Save 200+ hours of design and development work
+✓ Look like a Series A startup on day one
+✓ Use it for client projects and charge $5,000 to $20,000
+✓ Easy to customize even if you are a beginner
+✓ Lifetime free updates included
+✓ Commercial license for unlimited projects
+
+
+📦 WHAT IS INCLUDED IN YOUR DOWNLOAD
+
+▌ 12 production-ready pages
+   Home, About, Product, Pricing, Blog list, Blog article, 
+   Contact, FAQ, Changelog, Terms, Privacy Policy, and a 
+   custom 404 page.
+
+▌ 25+ premium components
+   Animated hero with orbiting gradient orb, animated stats 
+   counter, bento grid feature section, scroll-pinned product 
+   demo, testimonial wall, three-tier pricing comparison, 
+   accordion FAQ, custom magnetic cursor, smooth scroll, and 
+   much more.
+
+▌ Modern animations
+   Built with Framer Motion and Lenis smooth scroll. Every 
+   button, card, and section is animated with care. The 
+   custom magnetic cursor makes the entire site feel premium.
+
+▌ Clean, commented code
+   Next.js 15 with App Router. React 19. TypeScript throughout. 
+   Tailwind CSS with full design tokens. Easy to read, easy to 
+   modify.
+
+▌ One-file content editing
+   All your text, links, prices, and FAQ live in a single 
+   content.ts file. Change one file, update your whole site. 
+   No hunting through code.
+
+▌ Fully responsive
+   Desktop, tablet, mobile. Tested across all major browsers.
+
+▌ Dark mode native
+   Designed from the ground up for dark mode. Looks premium 
+   on every screen.
+
+▌ SEO ready
+   Built-in metadata, Open Graph tags, and Twitter cards.
+
+▌ Detailed documentation
+   Step-by-step setup guide for complete beginners. Full 
+   customization documentation. License file. Everything you 
+   need.
+
+
+🎯 WHO IS THIS TEMPLATE FOR
+
+★ AI startup founders launching a new product
+★ Indie hackers shipping AI tools and LLM wrappers
+★ Agencies building websites for AI clients
+★ YC and accelerator companies that need a premium site fast
+★ Developers launching on Product Hunt
+★ Anyone tired of generic SaaS templates
+
+
+🛠 EASY TO SET UP
+
+Setup takes 60 seconds. No coding experience needed.
+
+   1. Download the ZIP file
+   2. Extract it
+   3. Open Terminal in the folder
+   4. Run: npm install
+   5. Run: npm run dev
+   6. Open http://localhost:3000
+
+Your site is now running on your computer.
+
+A complete step-by-step SETUP_GUIDE.txt is included that walks 
+you through everything, including how to deploy your site live 
+to the internet for free.
+
+
+🎨 EASY TO CUSTOMIZE
+
+All your content lives in ONE FILE.
+
+   Open lib/content.ts
+   Change your brand name, hero text, features, testimonials, 
+   pricing, and FAQ
+   Save the file
+   See your changes instantly
+
+Want to change colors? Edit one file: tailwind.config.ts.
+Want a new page? Copy an existing page template. Done.
+
+
+🌐 DEPLOY YOUR SITE FOR FREE
+
+The template is optimized for Vercel. Deployment takes 5 minutes 
+and costs nothing. You can also use Netlify, Cloudflare Pages, 
+or any other Next.js host.
+
+
+💎 TECHNICAL DETAILS
+
+   Framework: Next.js 15 with App Router
+   Language: TypeScript (with React 19)
+   Styling: Tailwind CSS
+   Animations: Framer Motion
+   Smooth scroll: Lenis
+   Icons: Lucide React
+   Code quality: ESLint configured
+   Build size: Optimized for Lighthouse 95+
+
+
+🎁 EVERYTHING YOU GET
+
+   📁 Full Next.js source code
+   📁 12 fully designed pages
+   📁 25+ reusable components
+   📁 Custom design system
+   📁 Documentation files
+   📁 Step-by-step setup guide
+   📁 Commercial license
+   📁 Lifetime free updates
+
+
+💰 WHY THIS PRICE IS A STEAL
+
+A custom AI startup website from an agency costs $15,000 to 
+$50,000 and takes 6 to 12 weeks.
+
+Nebula OS gives you the same quality in 48 hours for a fraction 
+of the price. One client project pays for it 50 times over.
+
+
+🔥 WHAT YOU SAVE
+
+   Design time: 80+ hours
+   Development time: 120+ hours
+   Animation engineering: 40+ hours
+   Total time saved: 200+ hours
+
+If your hourly rate is $50, that is $10,000 worth of work 
+for the price of dinner.
+
+
+🛡 REFUND POLICY
+
+14-day refund window. If the template does not work for you, 
+email and we will issue a full refund. No questions asked.
+
+
+💬 SUPPORT INCLUDED
+
+Email support for setup questions and bug fixes. We reply 
+within 24 hours.
+
+
+🔄 LIFETIME UPDATES
+
+Buy once, get every future update for free. We continuously 
+improve the template with new features, sections, and 
+optimizations.
+
+
+🎓 NO EXPERIENCE? NO PROBLEM
+
+The included setup guide is written for complete beginners. 
+If you can follow simple instructions, you can launch this site.
+
+
+🌟 LIVE DEMO
+
+[INSERT YOUR LIVE DEMO URL HERE]
+
+See every page, every animation, every interaction before 
+you buy.
+
+
+📜 COMMERCIAL LICENSE
+
+   ✓ Use on unlimited personal projects
+   ✓ Use on unlimited client projects
+   ✓ Modify the code however you want
+   ✓ Charge clients for sites built on this template
+   ✗ Cannot resell or redistribute the template itself
+
+Full license terms included in the download.
+
+
+─────────────────────────────────────────────────────────
+
+READY TO LAUNCH? CLICK BUY NOW AND START SHIPPING.
+
+Stop building generic websites. Start shipping premium ones.
+
+─────────────────────────────────────────────────────────
+
+
+═══════════════════════════════════════════════════════════════
+   4. PRODUCT TAGS
+═══════════════════════════════════════════════════════════════
+
+nextjs template, ai saas template, ai startup template, 
+framer motion template, premium website template, react 
+template, tailwind template, agency template, dark mode 
+template, saas landing page template
+
+
+═══════════════════════════════════════════════════════════════
+   5. SUGGESTED PRICING
+═══════════════════════════════════════════════════════════════
+
+Option A: SINGLE PRICE (easiest)
+   $249 - Full template with everything
+
+Option B: THREE-TIER (higher total revenue)
+   $149 - Starter (template only)
+   $249 - Standard (template + commercial license)
+   $497 - Founder (template + license + 1-hour video call)
+
+
+═══════════════════════════════════════════════════════════════
+   6. CALL-TO-ACTION BUTTON TEXT
+═══════════════════════════════════════════════════════════════
+
+Get Nebula OS — $249
+
+
+═══════════════════════════════════════════════════════════════
+   7. SCREENSHOTS TO UPLOAD (10 images recommended)
+═══════════════════════════════════════════════════════════════
+
+Take screenshots from your live demo and upload to Gumroad:
+
+1. THUMBNAIL (1280x720)
+   Hero section with the animated orb visible
+   Include the title "NEBULA OS" in large text
+   Add a small badge with tech stack names
+
+2. Full homepage screenshot
+
+3. Bento grid features section
+
+4. Scroll-pinned product demo
+
+5. Use cases section
+
+6. Testimonials section
+
+7. Pricing page
+
+8. Blog page
+
+9. Mobile view (3 phones side by side showing hero, features, 
+   pricing)
+
+10. Animated GIF or short video of scrolling through the site
+    (this is the highest-converting asset, do not skip it)
+
+
+═══════════════════════════════════════════════════════════════
+   END OF GUMROAD LISTING
+═══════════════════════════════════════════════════════════════
